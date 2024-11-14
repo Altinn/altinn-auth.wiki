@@ -1,7 +1,7 @@
 # Authentication
 
 ## Begreper
-- Partyid = Intern id hos Altinn (Altinn2-begrep)
+- Partyid = Intern id hos Altinn (Altinn2-begrep). F.eks 51686389
 
 ## Systembruker
 API-dokumentasjon https://docs.altinn.studio/nb/authentication/guides/systemauthentication-for-apiproviders/
