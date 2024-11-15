@@ -1,30 +1,35 @@
 # Authentication
+Denne veiledningen gir en oversikt over viktige begreper, oppsett av testdata og metoder for å opprette en Systembruker i Altinn i testsamenheng. 
 
-## Begreper
-- **Partyid**: Intern ID hos Altinn (Altinn2-begrep). Eksempel: `51686389`.
+## 1. Begreper
+- **Partyid**: En intern ID brukt i Altinn (knyttet til Altinn2). Eksempel: `51686389`.
 
-## Testdata
+## 2. Testdata Setup
 
-### Ressursregisteret
-For å opprette ressurser i ressursregisteret, gå til [Altinn Studio Dev](https://dev.altinn.studio/). Bruk din egen GitHub-konto som er knyttet til Altinn. Dette er nødvendig for å kunne opprette et system i Systemregisteret.
+### 2.1 Ressursregisteret
+For å opprette ressurser i ressursregisteret, gå til [Altinn Studio Dev](https://dev.altinn.studio/). Bruk din GitHub-konto knyttet til Altinn. Dette er nødvendig for å kunne opprette et system i **Systemregisteret**.
 
-## Systembruker
-For mer informasjon, se API-dokumentasjonen: [System Authentication for API Providers](https://docs.altinn.studio/nb/authentication/guides/systemauthentication-for-apiproviders/).
+## 3. Opprettelse av Systembruker
 
-### Sende forespørsel for å opprette Systembruker
-Dette kan gjøres via:
-- [E2E-test](https://github.com/Altinn/altinn-authentication/tree/main/test/Altinn.Platform.Authentication.SystemIntegrationTests)
-- **Bruno** (kommer snart på repo)
+### 3.1 API-dokumentasjon
+For mer informasjon om autentisering, se API-dokumentasjonen: [System Authentication for API Providers](https://docs.altinn.studio/nb/authentication/guides/systemauthentication-for-apiproviders/).
 
-### Sluttbrukerstyrt opprettelse av Systembruker
+### 3.2 Metoder for opprettelse
+Du kan opprette en systembruker ved å bruke en av følgende metoder:
 
-#### GUI
-Opprett ny systemtilgang via GUI: 
-- [Lag ny systemtilgang i AT 22](https://authn.ui.at22.altinn.cloud/authfront/ui/auth/overview)
+- **E2E-test**: Bruk vår integrasjonstest: [System Integration Tests](https://github.com/Altinn/altinn-authentication/tree/main/test/Altinn.Platform.Authentication.SystemIntegrationTests).
+- **Bruno**: Et verktøy som snart blir tilgjengelig i repoet.
+
+## 4. Sluttbrukerstyrt Opprettelse av Systembruker
+
+### 4.1 GUI
+Opprett systemtilgang ved å bruke GUI:
+- [Lag ny systemtilgang i AT22](https://authn.ui.at22.altinn.cloud/authfront/ui/auth/overview)
 - [Lag ny systemtilgang i TT02](https://authn.ui.tt02.altinn.no/authfront/ui/auth/overview)
 
-Opprett Systemtilgang for sluttbruker
-- [Via egen test-gui "SmartCloud" i tt02](https://smartcloudaltinn.azurewebsites.net)
+### 4.2 SmartCloud Test-GUI
+Opprett systemtilgang for sluttbruker via SmartCloud:
+- [SmartCloud GUI i TT02](https://smartcloudaltinn.azurewebsites.net)
 
-### Leverandørstyrt opprettelse av Systembruker
-- Dokumentasjon og veiledning kommer senere.
+## 5. Leverandørstyrt Opprettelse av Systembruker
+- Dokumentasjon og veiledning for leverandørstyrt opprettelse kommer snart.
