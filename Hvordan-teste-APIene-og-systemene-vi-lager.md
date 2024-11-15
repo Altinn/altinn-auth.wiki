@@ -1,24 +1,25 @@
 # Authentication
 
 ## Begreper
-- Partyid = Intern id hos Altinn (Altinn2-begrep). F.eks 51686389
+- **Partyid**: Intern ID hos Altinn (Altinn2-begrep). Eksempel: `51686389`.
 
 ## Testdata
+
 ### Ressursregisteret
-For å opprette ressurser i ressursregisteret - https://dev.altinn.studio/ (bruk din egen Github-konto som er knyttet til Altinn). Dette er relevant for å kunne opprette System i Systemregisteret.
+For å opprette ressurser i ressursregisteret, gå til [Altinn Studio Dev](https://dev.altinn.studio/). Bruk din egen GitHub-konto som er knyttet til Altinn. Dette er nødvendig for å kunne opprette et system i Systemregisteret.
 
 ## Systembruker
-API-dokumentasjon https://docs.altinn.studio/nb/authentication/guides/systemauthentication-for-apiproviders/
+For mer informasjon, se API-dokumentasjonen: [System Authentication for API Providers](https://docs.altinn.studio/nb/authentication/guides/systemauthentication-for-apiproviders/).
 
 ### Sende forespørsel for å opprette Systembruker
-Kan gjøres via [e2e-test](https://github.com/Altinn/altinn-authentication/tree/main/test/Altinn.Platform.Authentication.SystemIntegrationTests) eller via Bruno (kommer snart på repo). 
+Dette kan gjøres via:
+- [E2E-test](https://github.com/Altinn/altinn-authentication/tree/main/test/Altinn.Platform.Authentication.SystemIntegrationTests)
+- **Bruno** (kommer snart på repo)
 
 ### Sluttbrukerstyrt opprettelse av Systembruker
-#### GUI
-- Lag ny systemtilgang https://authn.ui.at22.altinn.cloud/authfront/ui/auth/overview
 
+#### GUI
+- Opprett ny systemtilgang via GUI: [Lag ny systemtilgang](https://authn.ui.at22.altinn.cloud/authfront/ui/auth/overview)
 
 ### Leverandørstyrt opprettelse av Systembruker
-
-
-
+- Dokumentasjon og veiledning kommer senere.
