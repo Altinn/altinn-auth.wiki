@@ -1,6 +1,20 @@
 # Authentication
 Denne veiledningen gir en oversikt over viktige begreper, oppsett av testdata og metoder for å opprette en Systembruker i Altinn i testsamenheng. 
 
+- [1. Begreper](#1-begreper)
+- [2. Testdata Setup](#2-testdata-setup)
+  - [2.1 Ressursregisteret](#21-ressursregisteret)
+  - [2.2 Tilgangsstyring og Tokens](#22-tilgangsstyring-og-tokens)
+    - [1. Maskinporten-token](#1-maskinporten-token)
+    - [2. Sluttbruker-token / Altinn-token](#2-sluttbruker-token--altinn-token)
+- [3. Opprettelse av Systembruker](#3-opprettelse-av-systembruker)
+  - [3.1 API-dokumentasjon](#31-api-dokumentasjon)
+  - [3.2 Metoder for opprettelse](#32-metoder-for-opprettelse)
+- [4. Sluttbrukerstyrt Opprettelse av Systembruker](#4-sluttbrukerstyrt-opprettelse-av-systembruker)
+  - [4.1 GUI](#41-gui)
+  - [4.2 SmartCloud Test-GUI](#42-smartcloud-test-gui)
+- [5. Leverandørstyrt Opprettelse av Systembruker](#5-leverandørstyrt-opprettelse-av-systembruker)
+
 <img src="https://docs.altinn.studio/nb/authentication/guides/systemauthentication-for-systemproviders/delegering2.png" alt="Opprett systembruker på system" width="30%"> 
 
 ## 1. Begreper
