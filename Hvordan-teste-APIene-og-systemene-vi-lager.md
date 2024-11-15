@@ -11,11 +11,21 @@ Denne veiledningen gir en oversikt over viktige begreper, oppsett av testdata og
 ### 2.1 Ressursregisteret
 For å opprette ressurser i ressursregisteret, gå til [Altinn Studio Dev](https://dev.altinn.studio/). Bruk din GitHub-konto knyttet til Altinn. Dette er nødvendig for å kunne opprette et system i **Systemregisteret**.
 
-### 2.2 Tilgangsstyring og tokens
-- For leverandørstyrte endepunkter har vi opprettet en egen maskinportenklient du kan benytte [denne](https://sjolvbetjening.test.samarbeid.digdir.no/integrations/89708189-bb7f-475b-b0ac-0219f3271318) maskinporten-klienten. Den har følgende egenskaper:
-- Navn: SystembrukerForSpesifikkOrgVegard
-- Kunden (leverandør) orgnummer: 312605031 
-Denne klienten benyttes i [e2e-testene](https://github.com/Altinn/altinn-authentication/tree/main/test/Altinn.Platform.Authentication.SystemIntegrationTests).
+### 2.2 Tilgangsstyring og Tokens
+
+#### 1. Maskinporten-token
+For leverandørstyrte endepunkter har vi opprettet en egen Maskinporten-klient du kan benytte: [Maskinporten-klient](https://sjolvbetjening.test.samarbeid.digdir.no/integrations/89708189-bb7f-475b-b0ac-0219f3271318).
+
+**Egenskaper for Maskinporten-klienten:**
+- **Navn**: `SystembrukerForSpesifikkOrgVegard`
+- **Leverandørs orgnummer**: `312605031`
+
+Denne Maskinporten-klienten benyttes i våre [E2E-tester](https://github.com/Altinn/altinn-authentication/tree/main/test/Altinn.Platform.Authentication.SystemIntegrationTests).
+
+#### 2. Sluttbruker-token / Altinn-token
+Dersom du trenger å gjøre forespørsler mot API på vegne av en sluttbruker, eller ønsker å slippe å bruke Maskinporten-token, kan du benytte [Altinn-testtools-token-generator (passordbeskyttet)](https://altinn-testtools-token-generator.azurewebsites.net/api/GetEnterpriseToken?env=at22&scopes=altinn:authentication/systemuser.request.write&org=digdir&orgNo=991825827&ttl=60000).
+
+**Merk**: For å få tilgang til denne generatoren, trenger du brukernavn og passord. Kontakt en person i Authentication- eller Authorization-teamet for å få dette.
 
 ## 3. Opprettelse av Systembruker
 
