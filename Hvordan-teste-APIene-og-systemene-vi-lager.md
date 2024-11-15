@@ -23,5 +23,8 @@ Opprett ny systemtilgang via GUI:
 - [Lag ny systemtilgang i AT 22](https://authn.ui.at22.altinn.cloud/authfront/ui/auth/overview)
 - [Lag ny systemtilgang i TT02](https://authn.ui.tt02.altinn.no/authfront/ui/auth/overview)
 
+Opprett Systemtilgang for sluttbruker
+- [Via egen test-gui "SmartCloud" i tt02](https://smartcloudaltinn.azurewebsites.net)
+
 ### Leverandørstyrt opprettelse av Systembruker
 - Dokumentasjon og veiledning kommer senere.
