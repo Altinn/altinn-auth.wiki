@@ -1,7 +1,7 @@
 ### Authentication
 Denne veiledningen gir en oversikt over viktige begreper, oppsett av testdata og metoder for å opprette en Systembruker i Altinn i testsamenheng. 
 
-<img src="https://docs.altinn.studio/nb/authentication/guides/systemauthentication-for-systemproviders/delegering2.png" alt="Opprett systembruker på system" width="20%"> 
+<img src="https://docs.altinn.studio/nb/authentication/guides/systemauthentication-for-systemproviders/delegering2.png" alt="Opprett systembruker på system" width="30%"> 
 
 ## 1. Begreper
 - **Partyid**: En intern ID brukt i Altinn (knyttet til Altinn2). Eksempel: `51686389`.
