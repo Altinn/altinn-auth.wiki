@@ -19,7 +19,9 @@ Dette kan gjøres via:
 ### Sluttbrukerstyrt opprettelse av Systembruker
 
 #### GUI
-- Opprett ny systemtilgang via GUI: [Lag ny systemtilgang](https://authn.ui.at22.altinn.cloud/authfront/ui/auth/overview)
+Opprett ny systemtilgang via GUI: 
+- [Lag ny systemtilgang i AT 22](https://authn.ui.at22.altinn.cloud/authfront/ui/auth/overview)
+- [Lag ny systemtilgang i TT02](https://authn.ui.tt02.altinn.no/authfront/ui/auth/overview)
 
 ### Leverandørstyrt opprettelse av Systembruker
 - Dokumentasjon og veiledning kommer senere.
