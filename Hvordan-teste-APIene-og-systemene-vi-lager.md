@@ -12,8 +12,10 @@ Denne veiledningen gir en oversikt over viktige begreper, oppsett av testdata og
 For å opprette ressurser i ressursregisteret, gå til [Altinn Studio Dev](https://dev.altinn.studio/). Bruk din GitHub-konto knyttet til Altinn. Dette er nødvendig for å kunne opprette et system i **Systemregisteret**.
 
 ### 2.2 Tilgangsstyring og tokens
-- For leverandørstyrte endepunkter har vi opprettet en egen maskinportenklient du kan benytte
- -- Test
+- For leverandørstyrte endepunkter har vi opprettet en egen maskinportenklient du kan benytte [denne](https://sjolvbetjening.test.samarbeid.digdir.no/integrations/89708189-bb7f-475b-b0ac-0219f3271318) maskinporten-klienten. Den har følgende egenskaper:
+- Navn: SystembrukerForSpesifikkOrgVegard
+- Kunden (leverandør) orgnummer: 312605031 
+Denne klienten benyttes i [e2e-testene](https://github.com/Altinn/altinn-authentication/tree/main/test/Altinn.Platform.Authentication.SystemIntegrationTests).
 
 ## 3. Opprettelse av Systembruker
 
