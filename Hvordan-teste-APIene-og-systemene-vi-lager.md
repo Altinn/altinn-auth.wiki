@@ -23,9 +23,22 @@ For leverandørstyrte endepunkter har vi opprettet en egen Maskinporten-klient d
 Denne Maskinporten-klienten benyttes i våre [E2E-tester](https://github.com/Altinn/altinn-authentication/tree/main/test/Altinn.Platform.Authentication.SystemIntegrationTests).
 
 #### 2. Sluttbruker-token / Altinn-token
+
 Dersom du trenger å gjøre forespørsler mot API på vegne av en sluttbruker, eller ønsker å slippe å bruke Maskinporten-token, kan du benytte [Altinn-testtools-token-generator (passordbeskyttet)](https://altinn-testtools-token-generator.azurewebsites.net/api/GetEnterpriseToken?env=at22&scopes=altinn:authentication/systemuser.request.write&org=digdir&orgNo=991825827&ttl=60000).
 
-**Merk**: For å få tilgang til denne generatoren, trenger du brukernavn og passord. Kontakt en person i Authentication- eller Authorization-teamet for å få dette.
+**URLer**
+
+1. **Sluttbruker-token** (for personlig autentisering på vegne av spesifikk bruker):  
+   [GetPersonalToken?env=at24&scopes=altinn:instances:read&pid=21883047939&userid=20012755&partyid=50651214&authLvl=3&ttl=3000](https://altinn-testtools-token-generator.azurewebsites.net/api/GetPersonalToken?env=at24&scopes=altinn:instances:read&pid=21883047939&userid=20012755&partyid=50651214&authLvl=3&ttl=3000)
+
+**Merk**: Endepunktet bruker `GetPersonalToken`, og parametrene inkluderer `pid`, `userid`, og `authLvl` for autentisering av sluttbruker.
+
+2. **Enterprise-token** (for systemautentisering på vegne av organisasjon):  
+   [GetEnterpriseToken?env=at22&scopes=altinn:authentication/systemuser.request.write&org=digdir&orgNo=991825827&ttl=60000](https://altinn-testtools-token-generator.azurewebsites.net/api/GetEnterpriseToken?env=at22&scopes=altinn:authentication/systemuser.request.write&org=digdir&orgNo=991825827&ttl=60000)
+
+**Merk**: Endepunktet bruker `GetEnterpriseToken`, og parametrene inkluderer `org` og `orgNo` for identifisering av organisasjon.
+
+**Viktig**: For å få tilgang til token-generatoren, trenger du brukernavn og passord. Kontakt en person i Authentication- eller Authorization-teamet for tilgang.
 
 ## 3. Opprettelse av Systembruker
 
