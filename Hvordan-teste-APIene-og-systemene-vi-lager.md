@@ -11,6 +11,10 @@ Denne veiledningen gir en oversikt over viktige begreper, oppsett av testdata og
 ### 2.1 Ressursregisteret
 For å opprette ressurser i ressursregisteret, gå til [Altinn Studio Dev](https://dev.altinn.studio/). Bruk din GitHub-konto knyttet til Altinn. Dette er nødvendig for å kunne opprette et system i **Systemregisteret**.
 
+### 2.2 Tilgangsstyring og tokens
+- For leverandørstyrte endepunkter har vi opprettet en egen maskinportenklient du kan benytte
+ -- Test
+
 ## 3. Opprettelse av Systembruker
 
 ### 3.1 API-dokumentasjon
@@ -28,6 +32,8 @@ Du kan opprette en systembruker ved å bruke en av følgende metoder:
 Opprett systemtilgang ved å bruke GUI:
 - [Lag ny systemtilgang i AT22](https://authn.ui.at22.altinn.cloud/authfront/ui/auth/overview)
 - [Lag ny systemtilgang i TT02](https://authn.ui.tt02.altinn.no/authfront/ui/auth/overview)
+
+***
 
 ### 4.2 SmartCloud Test-GUI
 Opprett systemtilgang for sluttbruker via SmartCloud:
