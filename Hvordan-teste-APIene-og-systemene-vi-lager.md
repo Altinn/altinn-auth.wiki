@@ -24,6 +24,7 @@ Denne veiledningen gir en oversikt over viktige begreper, oppsett av testdata og
 
 ### 2.1 Ressursregisteret
 For å opprette ressurser i ressursregisteret, gå til [Altinn Studio Dev](https://dev.altinn.studio/). Bruk din GitHub-konto knyttet til Altinn. Dette er nødvendig for å kunne opprette et system i **Systemregisteret**.
+For å endre på ressurser gå til [Resource Admin](https://dev.altinn.studio/resourceadm/ttd/ttd-resources)
 
 ### 2.2 Tilgangsstyring og Tokens
 
