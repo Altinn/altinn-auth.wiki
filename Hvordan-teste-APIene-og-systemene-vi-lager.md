@@ -88,3 +88,4 @@ Opprett systemtilgang for sluttbruker via SmartCloud:
 - Leverandørstyrt opprettelse av systembruker
 - Hent systembruker for vendor
 - https://platform.at22.altinn.cloud/authentication/api/v1/systemuser/byExternalId?systemUserOwnerOrgNo=314168267&systemProviderOrgNo=314330897&clientId=ab885416-d64d-4606-94aa-18878d7c4ec1 - brukt av Maskinporten for å validere systembruker
+- Testing av feilscenarier: https://github.com/Altinn/altinn-authentication-frontend/issues/441
