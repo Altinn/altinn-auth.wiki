@@ -14,7 +14,7 @@ Denne veiledningen gir en oversikt over viktige begreper, oppsett av testdata og
   - [4.1 GUI](#41-gui)
   - [4.2 SmartCloud Test-GUI](#42-smartcloud-test-gui)
 - [5. Leverandørstyrt Opprettelse av Systembruker](#5-leverandørstyrt-opprettelse-av-systembruker)
-- [6. Scenarior som bør testes ved nye versjoner](#6-Testscenarier)
+- [6. Testscenarier](#6-Testscenarier)
 
 <img src="https://docs.altinn.studio/nb/authentication/guides/systemauthentication-for-systemproviders/delegering2.png" alt="Opprett systembruker på system" width="30%"> 
 
