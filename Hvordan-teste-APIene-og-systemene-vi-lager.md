@@ -91,7 +91,7 @@ Opprett systemtilgang for sluttbruker via SmartCloud:
 - https://platform.at22.altinn.cloud/authentication/api/v1/systemuser/byExternalId?systemUserOwnerOrgNo=314168267&systemProviderOrgNo=314330897&clientId=ab885416-d64d-4606-94aa-18878d7c4ec1 - brukt av Maskinporten for å validere systembruker
 - Testing av feilscenarier: https://github.com/Altinn/altinn-authentication-frontend/issues/441
 
-#### 7. Ytterligere verifikasjon mot Authorization
+### 7. Ytterligere verifikasjon mot Authorization
 Systembruker lar deg ikke per nå slå opp hvilke rettigheter du har på en enkel måte, men man kan sjekke dette direkte i databasen til Authorization:
 - `SELECT resourceregistrydelegationchangeid, delegationchangetype, resourceid_fk, offeredbypartyid, coveredbypartyid, coveredbyuserid, performedbyuserid, performedbypartyid, blobstoragepolicypath, blobstorageversionid, created, fromuuid, fromtype, touuid, totype, performedbyuuid, performedbytype
 	FROM delegation.resourceregistrydelegationchanges
