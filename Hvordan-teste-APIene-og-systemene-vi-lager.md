@@ -15,6 +15,7 @@ Denne veiledningen gir en oversikt over viktige begreper, oppsett av testdata og
   - [4.2 SmartCloud Test-GUI](#42-smartcloud-test-gui)
 - [5. Leverandørstyrt Opprettelse av Systembruker](#5-leverandørstyrt-opprettelse-av-systembruker)
 - [6. Testscenarier](#6-Testscenarier)
+- [7. Verifikasjon mot Authorization](#6-ytterligere-verifikasjon-mot-Authorization)
 
 <img src="https://docs.altinn.studio/nb/authentication/guides/systemauthentication-for-systemproviders/delegering2.png" alt="Opprett systembruker på system" width="30%"> 
 
@@ -89,3 +90,10 @@ Opprett systemtilgang for sluttbruker via SmartCloud:
 - Hent systembruker for vendor
 - https://platform.at22.altinn.cloud/authentication/api/v1/systemuser/byExternalId?systemUserOwnerOrgNo=314168267&systemProviderOrgNo=314330897&clientId=ab885416-d64d-4606-94aa-18878d7c4ec1 - brukt av Maskinporten for å validere systembruker
 - Testing av feilscenarier: https://github.com/Altinn/altinn-authentication-frontend/issues/441
+
+#### 7. Ytterligere verifikasjon mot Authorization
+Systembruker lar deg ikke per nå slå opp hvilke rettigheter du har på en enkel måte, men man kan sjekke dette direkte i databasen til Authorization:
+- `SELECT resourceregistrydelegationchangeid, delegationchangetype, resourceid_fk, offeredbypartyid, coveredbypartyid, coveredbyuserid, performedbyuserid, performedbypartyid, blobstoragepolicypath, blobstorageversionid, created, fromuuid, fromtype, touuid, totype, performedbyuuid, performedbytype
+	FROM delegation.resourceregistrydelegationchanges
+	WHERE touuid = 'a6355a68-86b8-4344-8a81-0248cb461468' --Din SystemUserUuid her
+	ORDER BY resourceregistrydelegationchangeid ASC;`
