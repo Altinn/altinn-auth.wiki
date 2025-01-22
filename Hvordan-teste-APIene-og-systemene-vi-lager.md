@@ -85,6 +85,7 @@ Opprett systemtilgang for sluttbruker via SmartCloud:
 - Dokumentasjon og veiledning for leverandørstyrt opprettelse kommer snart.
 
 ### 6. Testscenarier
+#### Authentication
 - Sluttbrukerstyrt opprettelse av systembruker
 - Leverandørstyrt opprettelse av systembruker
 - Hent systembruker for vendor
