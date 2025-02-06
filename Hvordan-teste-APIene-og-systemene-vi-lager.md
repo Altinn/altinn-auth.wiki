@@ -85,7 +85,7 @@ Opprett systemtilgang for sluttbruker via SmartCloud:
 - Dokumentasjon og veiledning for leverandørstyrt opprettelse kommer snart.
 
 ### 6. Testscenarier
-#### Authentication
+#### 6.1 Systembruker
 - Sluttbrukerstyrt opprettelse av systembruker
 - Leverandørstyrt opprettelse av systembruker
 - Hent systembruker for vendor
@@ -93,6 +93,9 @@ Opprett systemtilgang for sluttbruker via SmartCloud:
 - Testing av feilscenarier: https://github.com/Altinn/altinn-authentication-frontend/issues/441
 - Systembrukerforespørsel skal expire etter 10 dager (må i databasen for å manipulere utløpsdato manuelt for å unngå ventetid, så har ingen e2e-test her)
 - Systsembruker opprettet med orgnummer som externalRef og en annen bruker som oppretter egen unik externalRef, se hva man får treff på når man forsøker å hente Systembruker uten å angi externalRef til Maskinporten
+
+##### 6.2 Systembruker med Apps.
+- Per nå (leveranse 3) henter vi alle rettigheter for en app som er definert i altinnstudio hos Access Management, og sender alt vi får i responsen til delegerings-APIet. Et testscenario her kan være å sette sammen ulike konfigurasjoner for en App og se at du får opprettet Systembruker med appen. En videre sjekk bør handle om bruksmønsteret til appen med systembrukertoken (kost/nytte-vurdering).
 
 ### 7. Ytterligere verifikasjon mot Authorization
 Systembruker lar deg ikke per nå slå opp hvilke rettigheter du har på en enkel måte, men man kan sjekke dette direkte i databasen til Authorization:
